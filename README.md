@@ -26,6 +26,16 @@ lol_metrics/
 └── tests/
 ```
 
+## Dados
+
+Os CSVs não são versionados. Coloque em `data/raw/` os arquivos abaixo (só as colunas usadas pelo pipeline):
+
+| arquivo | colunas usadas |
+|---|---|
+| `competitivo_jogadores_jogos.csv` | uma linha por jogador x jogo: `game_id`, `player_id`, `name`, `role`, `side`, `league_slug`, `patch`, `date`, `duration`, `champion`, `team_id`, `team_code`, `win`, `kills`, `deaths`, `assists`, `cs`, `gold`, `kill_participation`, `damage_share`, `wards_placed`, `wards_destroyed` |
+| `competitivo_jogadores.csv` | cadastro: `id`, `nick`, `league` |
+| `competitivo_times.csv` | cadastro: `code` (tag do time, usada para resolver nicks sem id) |
+
 ## Instalação (Windows / PowerShell)
 
 ```powershell
