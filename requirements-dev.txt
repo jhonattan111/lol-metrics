@@ -1,0 +1,13 @@
+# Ambiente de desenvolvimento: dependencias de execucao + o pacote em modo editavel + ferramentas.
+-r requirements.txt
+-e .
+
+pytest==9.2.0
+ruff==0.17.6
+
+# dependencias do pytest
+colorama==0.4.6
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+Pygments==2.21.0

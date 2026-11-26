@@ -1,0 +1,24 @@
+# ambiente
+.venv/
+venv/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# saidas geradas pelo pipeline
+output/
+
+# dados brutos (nao versionados; coloque os CSVs em data/raw/)
+*.csv
+
+# editor / SO
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
