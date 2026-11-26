@@ -94,3 +94,7 @@ ruff check .
 ```
 
 Os parâmetros do modelo (pesos por rota, encolhimentos, escala) ficam todos em `src/lol_metrics/config.py`.
+
+## Licença
+
+[MIT](LICENSE)
